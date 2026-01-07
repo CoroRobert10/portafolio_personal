@@ -1,0 +1,924 @@
+/*==========================================================*/
+/*==== 0. ESTILOS GLOBALES ====*/
+/*==========================================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    list-style: none;
+}
+
+section {
+    width: 100%;
+    position: relative;
+    padding: 8rem 12%; 
+}
+
+/* ========================================================== */
+/* ==== 1. HEADER ==== */
+/* ========================================================== */
+
+header {
+    position: fixed;
+    top: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+    background-color: rgb(0, 0, 0, 0.8);
+    backdrop-filter: blur(8px);
+    color: white;
+    padding: 0.5rem 1.5rem;
+    border-radius: 3rem;
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 600;
+    text-wrap: nowrap;
+    transition: 0.3s ease-in-out;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links li a {
+    position: relative;
+    color: white;
+    font-weight: 300;
+}
+
+.nav-links li a::before {
+    position: absolute;
+    content: '';
+    width: 0;
+    left: 0;
+    height: 5px;
+    top: 25px;
+    border-radius: 1rem;
+    transition: 0.3s ease-in-out;
+    background: linear-gradient(to right, rgb(0, 157, 255), rgb(255, 7, 193));
+}
+
+.nav-links li a:hover::before {
+    width: 100%;
+}
+
+.visit-btn{
+    padding: 0.8rem 1.5rem;
+    border-radius: 3rem;
+    border: none;
+    font-weight: 500;
+    font-size: 1rem;
+    color: white;
+    cursor: pointer;
+    text-wrap: nowrap;
+    transition: 0.3s ease-in-out;
+    background: linear-gradient(to right, rgb(0, 157, 255), rgb(255, 7, 193));
+}
+
+.visit-btn:hover {
+    background: linear-gradient(to right, rgb(255, 7, 193), rgb(0, 157, 255));
+    transform: scale(1.03);
+}
+
+#menu-icon {
+    font-size: 2rem;
+    display: none;
+}
+
+/* ========================================================== */
+/* ==== 2. SECCIÓN HOME (INICIO) === */
+/* ========================================================== */
+
+#home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#home .home-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10rem;
+}
+
+#home img {
+    width: 25vw;
+    border-radius: 15%;
+}
+
+/* Contenedor de texto e info de Home */
+
+#home .info-box {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: flex-start; 
+    justify-content: center;
+    gap: 1.5rem;
+    text-align: left; 
+}   
+
+#home .info-box h3{
+    font-size: 1.8rem;
+    font-weight: 500;
+    opacity: 0.8;
+}
+
+/* Título principal del HOME */
+#home .info-box h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    background: linear-gradient(to right, rgb(255, 7, 193), rgb(0, 157, 255));
+    background-clip: text;
+    color: transparent;
+}
+
+/* Estilo para "Futuro Analista de Datos" */
+#home .gradient-text {
+    font-size: 1.7rem; 
+    font-weight: 500;
+    background: linear-gradient(to right, rgb(255, 7, 193), rgb(0, 157, 255));
+    background-clip: text;
+    color: transparent;
+}
+
+/* Estilos de Redes Sociales */
+#home .socials {
+    display: flex;
+    gap: 2rem;
+    margin-top: 1rem; 
+}
+
+#home .socials ion-icon{
+    font-size: 2.5rem;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+#home .socials ion-icon:hover {
+    transform: scale(1.1);
+}
+
+/* Estilos de botones (Compartidos, pero solo se usan en Home en tu versión original) */
+.btn-group {
+    display: flex;
+    gap: 1rem;
+}
+
+/* Botón "Download cv" */
+.btn {
+    border-radius: 3rem;
+    padding: 0.5rem 1.5rem;
+    border: 2px solid rgb(0, 157, 255); 
+    color: rgb(0, 157, 255);
+    cursor: pointer;
+    font-weight: 500;
+    text-wrap: nowrap;
+    transition: 0.2s ease-in-out;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: linear-gradient(to right, rgb(0, 157, 255), rgb(255, 7, 193));
+    color: white;
+    border-color: transparent;
+}
+
+/* ========================================================== */
+/* ==== 3. SECCIÓN ACERCA DE MÍ === */
+/* ========================================================== */
+
+#about-me {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f9f9f9; 
+}
+
+/* Contenedor para distribuir texto e imagen (flex) */
+#about-me .about-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center; 
+    justify-content: center;
+    gap: 8rem; 
+    max-width: 1200px;
+    width: 100%;
+}
+
+/* Caja de texto de 'Acerca de Mí' */
+#about-me .info-box {
+    display: flex;
+    flex-direction: column;
+    text-align: left; /* Alineado a la izquierda para el contenido de texto */
+    align-items: flex-start; /* Los elementos internos se alinean a la izquierda */
+    justify-content: center;
+    gap: 1.5rem;
+    flex: 1;
+    max-width: 600px; 
+}
+
+/* Título de la sección (Gradiente) */
+.gradient-title {
+    font-size: 3.5rem; /* Tamaño un poco más grande para los títulos de sección */
+    font-weight: 700;
+    margin-bottom: 1rem; 
+    /* Estilo del gradiente */
+    background: linear-gradient(to right, rgb(255, 7, 193), rgb(0, 157, 255));
+    background-clip: text;
+    color: transparent; 
+}
+
+#about-me .info-box p {
+    font-size: 1.15rem; 
+    line-height: 1.7; 
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+/* Contenedor de la imagen animada */
+#about-me .about-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#about-me .about-image img {
+    max-width: 100%; 
+    height: auto;
+    width: 400px; 
+    object-fit: contain;
+    transition: transform 0.3s ease-in-out;
+}
+
+#about-me .about-image img:hover {
+    transform: scale(1.05); 
+}
+
+/* ========================================================== */
+/* ==== 4. SECCIÓN HERRAMIENTAS  ==== */
+/* ========================================================== */
+
+.section-herramientas {
+    position: relative;
+    padding: 50px 0; /* Padding interno para separar el header de la sección */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+}
+
+/* Contenedor del título y subtítulo de la sección */
+.header-herramientas {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    max-width: 800px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+/* Estilo del subtítulo de la sección de herramientas */
+.header-herramientas p {
+    font-size: 1.2em;
+    line-height: 1.6;
+    color: #555;
+    max-width: 600px;
+}
+
+/* Contenedor de las tarjetas de Habilidad */
+.skill-card-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    align-content: flex-start;
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto 80px auto; 
+    gap: 25px 30px;
+}
+
+.skill {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 150px;
+}
+
+.skill > img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    filter: drop-shadow(0 4px 4px rgba(0, 0, 0, .15));
+    margin-bottom: 10px;
+}
+
+.skill p {
+    font-size: 1em; 
+    font-weight: 500;
+    color: #333;
+    margin: 0;
+    text-align: center;
+}
+
+/* ========================================================== */
+/* ==== 5. FOOTER  ==== */
+/* ========================================================== */
+
+footer {
+    bottom: 0;
+    left: 0;
+    height: 10rem;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem; 
+    align-items: center;
+    justify-content: center;
+}
+
+.copyright {
+    color: #555;
+    font-size: 0.9rem;
+}
+
+/* ========================================================== */
+/* ==== 5. SECCIÓN PROYECTOS  ==== */
+/* ========================================================== */
+
+.projects-section {
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.projects-header {
+    margin-bottom: 3rem;
+}
+
+/* Estilos para los botones de filtro */
+.filter-controls {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 4rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 0.7rem 1.5rem;
+    border: 2px solid #ccc;
+    border-radius: 2rem;
+    background-color: transparent;
+    color: #555;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+/* Estilo para el botón activo (seleccionado) */
+.filter-btn.active {
+    background: linear-gradient(to right, rgb(0, 157, 255), rgb(255, 7, 193));
+    color: white;
+    border-color: transparent;
+}
+
+.filter-btn:hover:not(.active) {
+    border-color: rgb(0, 157, 255);
+}
+
+/* Contenedor de la cuadrícula de proyectos */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Estilo de la tarjeta de cada proyecto */
+.project-item {
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease-in-out, opacity 0.5s ease;
+    margin: 0 auto 5rem auto;
+}
+
+.project-links {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1rem; 
+}
+
+.project-item:hover {
+    transform: translateY(-5px);
+}
+
+.project-item img {
+    max-width: 800px;
+    aspect-ratio: 16 / 9;
+
+}
+
+.project-info {
+    padding: 1.5rem;
+    text-align: left;
+}
+
+.project-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.project-info p {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+.project-tag {
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    border-radius: 1rem;
+    background-color: #e0f7fa;
+    color: rgb(0, 157, 255);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.repo-link {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.3rem 0.8rem;
+    border-radius: 1rem;
+    background-color: #333; 
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.repo-link:hover {
+    background-color: rgb(0, 157, 255);
+}
+
+/* Espacio entre el ícono y el texto "Ver Código" */
+.repo-link i {
+    margin-right: 0.5rem;
+}
+
+/* Clase para ocultar proyectos (la usaremos con JavaScript) */
+.project-item.hidden {
+    display: none;
+    opacity: 0;
+}
+
+/* ========================================================== */
+/* ==== ESTILOS DEL BOTÓN DE VOLVER AL INICIO ==== */
+/* ========================================================== */
+
+.back-to-home-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 5rem;
+    padding-bottom: 3rem;
+}
+
+.back-to-home-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem 2rem;
+    border: 2px solid rgb(255, 7, 193); 
+    color: rgb(255, 7, 193); 
+    font-weight: 600;
+}
+
+.back-to-home-btn:hover {
+    background: linear-gradient(to right, rgb(0, 157, 255), rgb(255, 7, 193));
+    color: white;
+    border-color: transparent;
+}
+
+/* Estilo para el ícono */
+.back-to-home-btn ion-icon {
+    font-size: 1.2rem;
+}
+
+/* ========================================================== */
+/* ==== 6. SECCIÓN EXPERIENCIA Y EDUCACIÓN ==== */
+/* ========================================================== */
+
+#experience-education {
+    background-color: #f9f9f9;
+    padding-top: 5rem; 
+    padding-bottom: 5rem;
+}
+
+.content-wrapper {
+    max-width: 900px; 
+    margin: 0 auto; 
+    padding: 2rem;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.section-title {
+    font-size: 2.8rem; 
+    font-weight: 700;
+    margin-bottom: 2.5rem;
+    text-align: center
+}
+
+/* --- Estilos para la sección de Educación --- */
+.education-section {
+    margin-bottom: 4rem;
+}
+
+.education-item {
+    margin-bottom: 2rem;
+}
+
+.education-item h3 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.education-item p {
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+.education-item p span {
+    font-weight: 600;
+    color: #333;
+}
+
+.education-item .status {
+    font-style: italic;
+    color: #777;
+    margin-top: 0.3rem;
+    font-size: 1rem;
+}
+
+.green-heart {
+    color: green; 
+    margin-left: 0.5rem;
+}
+
+/* --- Estilos para la sección de Experiencia (Desplegables) --- */
+.experience-dropdown {
+    margin-bottom: 1.5rem;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background-color: #fcfcfc;
+    transition: all 0.3s ease;
+}
+
+.experience-dropdown:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.experience-dropdown summary {
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #333;
+    cursor: pointer;
+    list-style: none; 
+    outline: none; 
+    position: relative;
+    user-select: none; 
+}
+
+/* Estilo para el ícono de desplegable */
+.experience-dropdown .dropdown-icon {
+    font-size: 1.8rem;
+    color: rgb(0, 157, 255);
+    transition: transform 0.3s ease;
+}
+
+/* Rotar el ícono cuando el desplegable está abierto */
+.experience-dropdown[open] .dropdown-icon {
+    transform: rotate(180deg);
+}
+
+.experience-details {
+    padding: 0 1.5rem 1.5rem; 
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.8;
+}
+
+.job-dates {
+    font-style: italic;
+    color: #888;
+    margin-bottom: 1rem;
+}
+
+.experience-details ul {
+    list-style: none; 
+    padding: 0;
+    margin-top: 1rem;
+}
+
+.experience-details ul li {
+    display: flex;
+    align-items: flex-start; 
+    margin-bottom: 0.8rem;
+}
+
+.experience-details .bullet-icon {
+    color: rgb(255, 7, 193); 
+    font-size: 0.8em;
+    margin-right: 0.8rem;
+    position: relative;
+    top: 0.3em;
+}
+
+/* ========================================================== */
+/* ==== MEDIA QUERIES PARA EXPERIENCIA Y EDUCACIÓN ==== */
+/* ========================================================== */
+
+@media (max-width: 768px) {
+    .content-wrapper {
+        padding: 1.5rem;
+    }
+    .section-title {
+        font-size: 2.2rem;
+        margin-bottom: 2rem;
+    }
+    .education-item h3 {
+        font-size: 1.3rem;
+    }
+    .education-item p {
+        font-size: 1rem;
+    }
+    .experience-dropdown summary {
+        font-size: 1.3rem;
+        padding: 1.2rem;
+    }
+    .experience-dropdown .dropdown-icon {
+        font-size: 1.5rem;
+    }
+    .experience-details {
+        padding: 0 1.2rem 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .content-wrapper {
+        padding: 1rem;
+    }
+    .section-title {
+        font-size: 1.8rem;
+        margin-bottom: 1.5rem;
+    }
+    .education-item h3 {
+        font-size: 1.1rem;
+    }
+    .education-item p {
+        font-size: 0.9rem;
+    }
+    .experience-dropdown summary {
+        font-size: 1.1rem;
+        padding: 1rem;
+    }
+    .experience-dropdown .dropdown-icon {
+        font-size: 1.2rem;
+    }
+    .experience-details {
+        padding: 0 1rem 1rem;
+    }
+    .experience-details ul li {
+        font-size: 0.9rem;
+    }
+}
+
+/* ========================================================== */
+/* ==== 7. SECCIÓN CERTIFICADOS === */
+/* ========================================================== */
+
+#certificates {
+    background-color: #ffffff;
+    padding-top: 5rem;
+}
+
+.certificates-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* 3 columnas en escritorio */
+    gap: 2rem;
+    margin-top: 3rem;
+    padding: 0 2rem; /* Separación de los bordes del content-wrapper */
+}
+
+.certificate-item {
+    text-align: center;
+    cursor: pointer;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.certificate-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.certificate-item img {
+    width: 100%;
+    height: auto;
+    max-height: 180px; 
+    object-fit: contain; 
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+}
+
+.certificate-item p {
+    font-weight: 500;
+    color: #555;
+    font-size: 1rem;
+}
+
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 2000; 
+    padding-top: 60px; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    overflow: auto; 
+    background-color: rgb(0,0,0); 
+    background-color: rgba(0,0,0,0.9);
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    width: 80%;
+    max-width: 800px;
+}
+
+#caption {
+    margin: auto;
+    display: block;
+    width: 80%;
+    max-width: 800px;
+    text-align: center;
+    color: #ccc;
+    padding: 10px 0;
+    height: 150px;
+    font-size: 1.2rem;
+}
+
+/* Botón de cerrar */
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: #bbb;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Efecto de desvanecimiento de la imagen al abrir */
+@keyframes zoom {
+    from {transform:scale(0)} 
+    to {transform:scale(1)}
+}
+
+.modal-content, #caption {
+    animation-name: zoom;
+    animation-duration: 0.6s;
+}
+
+/* ========================================================== */
+/* ==== 6. MEDIA QUERIES ==== */
+/* ========================================================== */
+
+@media (max-width: 1024px) {
+    /* Ajustes para todas las secciones 'about' (home y about-me) */
+    .home .home-container, #about-me .about-container {
+        flex-direction: column; 
+        gap: 3rem;
+        text-align: center;
+    }
+    .home .info-box, #about-me .info-box {
+        align-items: center; 
+        text-align: center;
+        max-width: 80%; 
+    }
+
+    .home img {
+        width: 50vw; 
+    }
+
+    #about-me .about-image img {
+        width: 300px; 
+    }
+    
+    .gradient-title, .home h1 {
+        font-size: 3rem;
+    }
+
+    .btn-group {
+        justify-content: center; 
+    }
+}
+
+@media (max-width: 768px) {
+    section {
+        padding: 6rem 8%;
+    }
+    .home h1 {
+        font-size: 3rem;
+    }
+    .home .gradient-text {
+        font-size: 1.5rem;
+    }
+    .gradient-title {
+        font-size: 2.5rem;
+    }
+    #about-me .info-box p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 600px){
+     .header .nav-links {
+        display: none; 
+    }
+    .header #menu-icon {
+        display: block; 
+    }
+    .header .visit-btn{
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    section {
+        padding: 4rem 5%; 
+    }
+    .home h1 {
+        font-size: 2.5rem;
+    }
+    .home .gradient-text {
+        font-size: 1.2rem;
+    }
+    .gradient-title {
+        font-size: 2rem;
+    }
+    #about-me .about-image img {
+        width: 250px;
+    }
+}

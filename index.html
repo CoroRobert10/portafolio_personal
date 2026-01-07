@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | Roberto Coronel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+    <header class="header">
+        <a href="#" class="logo"><span>Bienvenidos</span></a>
+
+        <ul class="nav-links">
+            <li><a href="#projects">Proyectos</a></li>
+            <li><a href="#contact">Certificados</a></li>
+        </ul>
+
+        <ion-icon name="menu" id="menu-icon"></ion-icon>
+        <button class="visit-btn">Mi Github</button>
+    </header>
+
+    <section id="home" class="home section">
+        <div class="home-container about-container">
+            <img src="imagen-perfil.jpg" alt="Roberto Coronel">
+
+            <div class="info-box">
+                <div class="text">
+                    <h3>Hola, soy</h3>
+                    <h1>Roberto Coronel ✌️</h1>
+                    <span class="gradient-text"><strong>Futuro Analista de Datos</strong></span>
+                </div>
+
+                <div class="socials">
+                    <ion-icon name="logo-github"></ion-icon>
+                    <ion-icon name="logo-linkedin"></ion-icon>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about-me" class="about section-spacing">
+        <div class="about-container">
+            <div class="info-box">
+                 <h1 class="gradient-title">Acerca de mí</h1>
+                    <p>Apasionado por la Tecnología, actualmente me estoy formando como Analista de datos utilizando herramientas como <strong> Power BI, Excel, SQL, Python, Power Query y DAX </strong> para crear reportes automatizados, análisis eficientes y soluciones que optimicen procesos.</p>
+                    <p>Me considero una persona en constante aprendizaje y con muchas ganas de crecer en el mundo tecnológico. 💻📊</p>
+            <div class="btn-group">
+            </div>
+        </div>
+
+        <div class="about-image">
+            <img src="imagen-animada-con-portatil.png" alt="Mi foto">
+        </div>
+    </section>
+
+    <section id="herramientas" class="section-spacing">
+        <div class="section-herramientas">
+            <div class="header-herramientas">
+                 <h1 class="gradient-title">Mis habilidades</h1>
+                 <p>¡Apasionado por las nuevas tecnologias, nunca dejes de aprender! 😁</p>
+            </div>
+        </div>
+
+        <div class="skill-card-container">
+            <div class="skill"><img src="imagen-html.png" alt="HTML Icono"><p>HTML</p></div>
+            <div class="skill"><img src="imagen-css.png" alt="CSS Icono"><p>CSS</p></div>
+            <div class="skill"><img src="imagen-excel.png" alt="Excel Icono"><p>EXCEL</p></div>
+            <div class="skill"><img src="imagen-acces.png" alt="Access Icono"><p>ACCESS</p></div>
+            <div class="skill"><img src="imagen-power-bi.png" alt="Power BI Icono"><p>POWER BI</p></div>
+            <div class="skill"><img src="imagen-mysql.png" alt="MySQL Icono"><p>MYSQL</p></div>
+            <div class="skill"><img src="imagen-python.png" alt="Python Icono"><p>PYTHON</p></div>
+            <div class="skill"><img src="imagen-svc.png" alt="Visual Studio Icono"><p>VISUAL STUDIO</p></div>
+            <div class="skill"><img src="imagen-github.png" alt="Github Icono"><p>GITHUB</p></div>
+        </div>
+    </section>
+
+    <section id="projects" class="section-spacing projects-section">
+        <div class="projects-header">
+            <h1 class="gradient-title">Mis Proyectos Recientes</h1>
+        </div>
+
+        <div class="filter-controls">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="html-css">HTML-CS</button>
+            <button class="filter-btn" data-filter="excel">Excel</button>
+            <button class="filter-btn" data-filter="powerbi">Power BI</button>
+            <button class="filter-btn" data-filter="sql">SQL</button>
+            <button class="filter-btn" data-filter="python">Python</button>
+        </div>
+
+        <div class="project-item" data-category="excel">
+            <div class="project-card">
+                    <img src="Proyecto1_ReporteFinanciero.png"
+                    alt="Modelo Financiero en Excel">
+                <div class="project-info">
+                            <h3>Reporte de Ingresos y Utilidad Financiero</h3>
+                            <p>Uso avanzado de tablas dinámicas y Power Query para automatización de reportes.</p>
+            
+                    <div class="project-links">
+                            <span class="project-tag">Excel</span>
+                
+                        <a href="URL_DE_TU_REPOSITORIO_DE_GITHUB" target="_blank" class="repo-link">
+                            <i class="fa-brands fa-github"></i>
+                            <span>Ver Código</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+            <div class="project-card">
+                <div class="project-item" data-category="excel">
+                    <img src="Proyecto2_Reporte_de_Ventas.png"
+                    alt="Modelo de Ventas en Excel">
+                <div class="project-info">
+                            <h3>Reporte de Ventas</h3>
+                            <p>Uso avanzado de tablas dinámicas y Power Query para automatización de reportes.</p>
+            
+                    <div class="project-links">
+                            <span class="project-tag">Excel</span>
+                
+                        <a href="URL_DE_TU_REPOSITORIO_DE_GITHUB" target="_blank" class="repo-link">
+                            <i class="fa-brands fa-github"></i>
+                            <span>Ver Código</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <p class="copyright">❤️</p>
+        <p class="copyright">Hecho por Roberto Coronel</p>
+    </footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

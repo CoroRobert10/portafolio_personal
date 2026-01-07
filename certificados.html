@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Certificados | Roberto Coronel</title>
+</head>
+<body>
+
+<section id="certificates" class="section-spacing">
+    <div class="content-wrapper">
+        
+        <div class="back-to-home-container" style="margin-bottom: 3rem;">
+            <a href="index.html" class="btn back-to-home-btn">
+                <ion-icon name="arrow-up-circle-outline"></ion-icon>
+                <span>Volver al Inicio</span>
+            </a>
+        </div>
+
+        <h2 class="section-title gradient-text">Certificados y Logros</h2>
+
+        <div class="certificates-grid">
+            
+            <div class="certificate-item" onclick="openModal('certificado-power-bi.jpg', 'Certificado: Análisis de Datos con Power BI')">
+                <img src="mini-power-bi.jpg" alt="Miniatura Power BI">
+                <p>Power BI (Platzi)</p>
+            </div>
+
+            <div class="certificate-item" onclick="openModal('certificado-sql.jpg', 'Certificado: Fundamentos de Bases de Datos con SQL')">
+                <img src="mini-sql.jpg" alt="Miniatura SQL">
+                <p>SQL (Udemy)</p>
+            </div>
+
+            <div class="certificate-item" onclick="openModal('certificado-python.jpg', 'Certificado: Introducción a Python para Data Science')">
+                <img src="mini-python.jpg" alt="Miniatura Python">
+                <p>Python (Coursera)</p>
+            </div>
+
+            </div>
+
+    </div>
+</section>
+
+<div id="certModal" class="modal">
+    <span class="close-btn">&times;</span> 
+    <img class="modal-content" id="img01">
+    <div id="caption"></div>
+</div>
+
+<script src="certificados.js"></script> </body>
+</html>
